@@ -30,7 +30,8 @@ details.yr>summary .yl{font-family:var(--body);letter-spacing:0}
 .btn.o:hover{background:var(--ink);color:#fff;filter:none}
 
 /* 채널: 회색 상자 3개 → 선으로 나눈 목록 하나 */
-.chs{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.chs{display:flex;flex-direction:column}
+.chs .channel:first-child{padding-top:6px}
 .chs .channel{background:none;border-radius:0;padding:20px 0;border-bottom:1px solid var(--line);gap:14px 18px}
 .chs .ck{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--muted);margin-bottom:4px}
 .chs .channel strong{font-size:18px}
@@ -43,3 +44,4 @@ details.yr>summary .yl{font-family:var(--body);letter-spacing:0}
 
 /* 일정표 머리줄: 한글이라 본문 서체로 */
 .fix thead th{font-family:var(--body);font-size:12px;letter-spacing:0}
+@media (max-width:520px){.chs .channel .meta{flex-basis:100%}}
