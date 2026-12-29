@@ -22,7 +22,7 @@ footer .label{color:var(--muted)}
 
 /* 우승·입상: 목록 */
 .hon{column-gap:28px;row-gap:0}
-.ho{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0}
+.ho{background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0}
 .ho .m{width:40px;height:40px;font-size:12px}
 .g{background:#e3b53e;color:#2e2200}
 .s{background:#c5cad0;color:#24282c}
