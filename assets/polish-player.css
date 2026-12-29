@@ -1,0 +1,38 @@
+/* 선수 프로필 디자인 다듬기 (2026-12-29)
+   - 연두 빛 번짐 대신 또렷한 그림자
+   - 숫자 카드 5장 → 선으로 나눈 한 판, 입상 카드 8장 → 선으로 나눈 목록
+   - 한글 줄바꿈은 단어 단위, 흐린 글자는 한 단계 진하게 */
+body{word-break:keep-all;overflow-wrap:break-word}
+
+/* 히어로: 연두 번짐 빼고 결만 남기기 */
+.hero:before{background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 80px,transparent 80px 160px)}
+.tilt{filter:drop-shadow(0 26px 40px rgba(0,0,0,.6))}
+.kicker:before{box-shadow:none}
+
+/* 한글 라벨: mono·넓은 자간 빼기 */
+.sh .label{font-family:var(--kr);font-size:13px;font-weight:700;letter-spacing:0;text-transform:none;color:var(--muted)}
+footer .label{color:var(--muted)}
+.ho time,.gl time,.gl .n small,.note{color:var(--muted)}
+
+/* 시즌 숫자: 한 판 */
+.stats{gap:1px;background:#2c2c30;border-radius:12px;overflow:hidden}
+.st{border-radius:0}
+.st:after{display:none}
+.st small{color:#a9a9ae}
+
+/* 우승·입상: 목록 */
+.hon{column-gap:28px;row-gap:0}
+.ho{background:none;border:0;border-top:1px solid var(--line);border-radius:0;padding:16px 0}
+.ho .m{width:40px;height:40px;font-size:12px}
+.g{background:#e3b53e;color:#2e2200}
+.s{background:#c5cad0;color:#24282c}
+.b{background:#c98652;color:#2e1500}
+
+/* 커리어: 상자 대신 위 선 */
+.tl{gap:24px 28px}
+.tl li,.tl li.now{background:none;color:var(--ink);border-radius:0;border-top:2px solid var(--line);padding:16px 0 0}
+.tl li.now{border-top-color:var(--ink)}
+.tl li.now .y{color:var(--accent)}
+.tl li.now p{color:var(--muted)}
+@media (max-width:860px){.tl{gap:0}.tl li,.tl li.now{padding:16px 0 18px}}
+@media (min-width:861px){.tl{grid-template-columns:repeat(4,1fr)}}
