@@ -36,3 +36,4 @@ footer .label{color:var(--muted)}
 .tl li.now p{color:var(--muted)}
 @media (max-width:860px){.tl{gap:0}.tl li,.tl li.now{padding:16px 0 18px}}
 @media (min-width:861px){.tl{grid-template-columns:repeat(4,1fr)}}
+.tl a{font:700 13px/1.2 var(--kr);letter-spacing:0}
